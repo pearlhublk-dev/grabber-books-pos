@@ -1,0 +1,27 @@
+# Node / PNPM dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js & Turborepo builds
+.next/
+dist/
+.turbo/
+.vercel/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
